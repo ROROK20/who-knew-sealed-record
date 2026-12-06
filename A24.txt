@@ -1,0 +1,3 @@
+amendment A24 daily days 2026-12-02 and 2026-12-03 MISSED (v2 source gated on Hugging Face); authenticated reads, no code change; E-membership implementation deviation recorded; record only, no rule change (UTC date: 2026-12-06)
+sha256 of AMENDMENTS.md after A24:
+d11f89a6eb0230425e424dc2d14068da6774fdf4848edd5ce519612776feb86c  AMENDMENTS.md
