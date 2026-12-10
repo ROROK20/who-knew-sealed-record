@@ -1,0 +1,2 @@
+daily issue (A9 secondary arm), UTC day 2026-12-09, status ISSUED
+f29b879f056423b6bcd88885e4f51d78b9bc982cb4fae03a60af82d2fab72193  sealed list (sha256 of salt || list)
