@@ -1,0 +1,2 @@
+weekly issue, cut 2026-12-28 00:00 UTC, status ISSUED
+88f607e5dd9b2a92c5538623c8fe84c301a18236508b1d833d86c27cde5a7e3f  sealed list (sha256 of salt || list)
